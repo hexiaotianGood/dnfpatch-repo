@@ -1,0 +1,8 @@
+* text=auto eol=lf
+Packages -text
+Packages.gz binary
+Release -text
+Release.gpg binary
+InRelease -text
+debs/* binary
+.nojekyll -text
