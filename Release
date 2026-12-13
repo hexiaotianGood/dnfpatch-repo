@@ -5,13 +5,13 @@ Codename: stable
 Architectures: iphoneos-arm64
 Components: main
 Description: DNF鹰眼3.0 自建更新源（TrollFools/越狱 deb 通用）
-Date: Sun, 13 Dec 2026 14:26:44 +0800
+Date: Sun, 13 Dec 2026 14:27:20 +0800
 MD5Sum:
- 5a94c4990e140566fe0e669f470cc85f              988 Packages
- c7faf442eb19715225a11af2f37b48e9              488 Packages.gz
+ 9ab1160ac4f5420a788166742d7a058d              494 Packages
+ d2b1cc17a39510e5c91ba970d66f9afa              369 Packages.gz
 SHA1:
- 5cb4ea2a90396db5673739818090cfebeb079311              988 Packages
- d842f9171a57602dfdef54a3e9147f8b0ab377d9              488 Packages.gz
+ 7fb1e8373cb66d5b8f6fdd3937ed00f9f24962e7              494 Packages
+ b761bc190f91d453040edee68e464894dfd658bf              369 Packages.gz
 SHA256:
- 19f2d3314126a111d0378a7a08cbe6cd356ed86b1745b86a9309a3be003bfd01              988 Packages
- 0b090414b8d3404f2d4c8b5fa241a65c52dabaa5d318447f21cfbd94e5ea8612              488 Packages.gz
+ 35739f86127503c007238572e335f8d4ad3f9c21b5266d78994c4dfbf685b761              494 Packages
+ 0d99bae16999dd51909e6d6935c7f5ae43258915c86ce0b949b2ee5ae4fd2b8b              369 Packages.gz
