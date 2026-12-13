@@ -1,0 +1,17 @@
+Origin: DNF鹰眼 Patch Repo
+Label: DNF鹰眼
+Suite: stable
+Codename: stable
+Architectures: iphoneos-arm64
+Components: main
+Description: DNF鹰眼3.0 自建更新源（TrollFools/越狱 deb 通用）
+Date: Sun, 13 Dec 2026 13:40:15 +0800
+MD5Sum:
+ 1fee56e31d9bab79309008fdce1b73e9              494 Packages
+ f7debe6311ae978aeaa9686de5628d5a              372 Packages.gz
+SHA1:
+ 8969c627b6bf8b96d8a6fc47f00a1d78a1d0a064              494 Packages
+ d2b1c6958337544da2a5c8fff3921a8a955296c0              372 Packages.gz
+SHA256:
+ 61ac30910588af4958efca732f98cc4efdbb6a2fea4770732145ffda9852c07a              494 Packages
+ 8f4ae51b8ce559f7a91ba32b372ff145636158a27af63227463a93160d395484              372 Packages.gz
