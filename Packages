@@ -14,3 +14,19 @@ MD5sum: 09ceb9a9fa291547da84c11ed17ec181
 SHA1: e7917ab259b21343f3a055e2848e439e602da5f0
 SHA256: 450b5404007474c282d6b42a63b4ac43c5c74f2e222051da9031694084e58525
 
+Package: com.dnfpatch.msdkpixtdm
+Name: DNF鹰眼3.0
+Version: 1212
+Architecture: iphoneos-arm64
+Description: DNF Mobile mod menu v1125 (DNF鹰眼3.0)
+Maintainer: dnfpatch
+Author: dnfpatch
+Section: Tweaks
+Depends: mobilesubstrate | ellekit
+DnpVersion: v1212
+Filename: debs/com.dnfpatch.msdkpixtdm_1212_iphoneos-arm64.deb
+Size: 218764
+MD5sum: 63d5e1f97c339efe88c696062bbb5f89
+SHA1: 68f667474015ded0a5e8eb574069f397c557c7c2
+SHA256: a84acf6dd6034f47ac6239293cd3d21dc85cb86f3a8163fafb452344ea0227f1
+
